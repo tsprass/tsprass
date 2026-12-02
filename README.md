@@ -18,7 +18,7 @@ This profile hosts R packages and reproducible code associated with my research 
 - **R Package:** [DCCA (CRAN)](https://CRAN.R-project.org/package=DCCA)
 - **Papers & Code:**
   - [Codes_DCCA_JMVA](https://github.com/tsprass/Codes_DCCA_JMVA) — Prass & Pumi (2021). *On the behavior of the DFA and DCCA in trend-stationary processes*. *Journal of Multivariate Analysis*, 182, 104703. [doi:10.1016/j.jmva.2020.104703](https://doi.org/10.1016/j.jmva.2020.104703)
-  - [Codes_DCCA_ARFIMA](https://github.com/tsprass/Codes_DCCA_ARFIMA) — Prass & Pumi (2026). *A note on the behavior of the DFA and DCCA in trend-stationary ARFIMA processes*.
+  - [Codes_DCCA_ARFIMA](https://github.com/tsprass/Codes_DCCA_ARFIMA) — Prass & Pumi (2026). *DFA and DCCA beyond short memory: asymptotics and bootstrap inference for bivariate trend-stationary processes*.
 
 ### BTSR — Bounded Time Series Regression
 - **R Package:** [BTSR](https://github.com/tsprass/BTSR)
