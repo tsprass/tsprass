@@ -11,7 +11,7 @@ This profile hosts R packages and reproducible code associated with my research 
 ### PRTree — Probabilistic Regression Trees
 - **R Package:** [PRTree](https://github.com/tsprass/PRTree)
 - **Papers & Code:**
-  - [Codes_PRTree_AMMOD](https://github.com/tsprass/Codes_PRTree_AMMOD) — Prass, Neimaier, & Pumi (2026). *Handling Missing Data in Probabilistic Regression Trees*. *Applied Mathematical Modelling*, 117450. [doi:10.1016/j.apm.2026.117450](https://doi.org/10.1016/j.apm.2026.117450)
+  - [Codes_PRTree_AMMOD](https://github.com/tsprass/Codes_PRTree_AMMOD) — Prass, Neimaier, & Pumi (2027). *Handling missing data in probabilistic regression trees*. *Applied Mathematical Modelling*, 165, 117450. [doi:10.1016/j.apm.2026.117450](https://doi.org/10.1016/j.apm.2026.117450)
 
 ### DCCA — Detrended Fluctuation & Cross-Correlation Analysis
 - **R Package:** [DCCA (CRAN)](https://CRAN.R-project.org/package=DCCA)
