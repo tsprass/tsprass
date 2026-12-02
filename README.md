@@ -23,3 +23,7 @@ This profile hosts R packages and reproducible code associated with my research 
 
 ### PPMiss — Long-Range Dependence under Missing Data
 - **R Package:** [PPMiss](https://github.com/tsprass/PPMiss) — Copula-based estimator for long-range dependent processes under missing data
+
+---
+
+![Last updated](https://img.shields.io/github/last-commit/tsprass/tsprass?label=Last%20updated&style=flat-square)
