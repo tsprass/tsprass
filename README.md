@@ -1,16 +1,25 @@
-## Hi there 👋
+# Taiane Schaedler Prass
 
-<!--
-**tsprass/tsprass** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Professor of Statistics | [ORCID](https://orcid.org/0000-0003-3136-909X)
 
-Here are some ideas to get you started:
+This profile hosts R packages and reproducible code associated with my research projects, organized by theme.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Research Themes & Reproducible Code
+
+### PRTree — Probabilistic Regression Trees
+- **R Package:** [PRTree](https://github.com/tsprass/PRTree)
+- **Papers & Code:**
+  - [Codes_PRTree_AMMOD](https://github.com/tsprass/Codes_PRTree_AMMOD) — Comparison of PRTree and CART on regression datasets with missing values (*Applied Mathematical Modelling*)
+
+### DCCA — Detrended Fluctuation & Cross-Correlation Analysis
+- **R Package:** [DCCA (CRAN)](https://CRAN.R-project.org/package=DCCA)
+- **Papers & Code:**
+  - [Codes_DCCA_papers](https://github.com/tsprass/Codes_DCCA_papers) — Prass & Pumi (2021, *Journal of Multivariate Analysis*) and Prass & Pumi (2026)
+
+### BTSR — Bounded Time Series Regression
+- **R Package:** [BTSR](https://github.com/tsprass/BTSR)
+
+### PPMiss — Long-Range Dependence under Missing Data
+- **R Package:** [PPMiss](https://github.com/tsprass/PPMiss) — Copula-based estimator for long-range dependent processes under missing data
