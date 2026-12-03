@@ -13,6 +13,7 @@ This profile hosts R packages and reproducible code associated with my research 
 - **Papers & Code:**
   - [Codes_PRTree_AMMOD](https://github.com/tsprass/Codes_PRTree_AMMOD) — Prass, Neimaier, & Pumi (2027). *Handling missing data in probabilistic regression trees*. *Applied Mathematical Modelling*, 165, 117450. [doi:10.1016/j.apm.2026.117450](https://doi.org/10.1016/j.apm.2026.117450)
   - [Codes_PRTree_package](https://github.com/tsprass/Codes_PRTree_package) — Prass, Neimaier, & Pumi (2025). *PRTree: An R Package for Probabilistic Regression Trees with Built-in Missing Data Handling*. *arXiv:2510.03634*. [doi:10.48550/arXiv.2510.03634](https://doi.org/10.48550/arXiv.2510.03634)
+  - [Codes_PRTree_Clustering](https://github.com/tsprass/Codes_PRTree_Clustering) — Alonso & Prass (2026). *Cross-Prediction Symmetry Distance: A Tree-Based Method for Time Series Clustering with Exogenous Variables*.
 
 ### DCCA — Detrended Fluctuation & Cross-Correlation Analysis
 - **R Package:** [DCCA (CRAN)](https://CRAN.R-project.org/package=DCCA)
