@@ -23,6 +23,8 @@ This profile hosts R packages and reproducible code associated with my research 
 
 ### BTSR — Bounded Time Series Regression
 - **R Package:** [BTSR](https://github.com/tsprass/BTSR) ![updated](https://img.shields.io/github/last-commit/tsprass/BTSR?label=updated&style=flat-square)
+- **Papers & Code:**
+  - [Codes_MARMA_Environmetrics](https://github.com/tsprass/Codes_MARMA_Environmetrics) ![updated](https://img.shields.io/github/last-commit/tsprass/Codes_MARMA_Environmetrics?label=updated&style=flat-square) — Pumi, Matsuoka, Prass, & Palm (2026). *A Matsuoka-Based GARMA Model for Environmental and Energy Systems: Theory, Estimation, and Applications*. *Environmetrics*, 37(3), e70095. [doi:10.1002/env.70095](https://doi.org/10.1002/env.70095)
 
 ### PPMiss — Long-Range Dependence under Missing Data
 - **R Package:** [PPMiss](https://github.com/tsprass/PPMiss) ![updated](https://img.shields.io/github/last-commit/tsprass/PPMiss?label=updated&style=flat-square) — Copula-based estimator for long-range dependent processes under missing data
