@@ -22,7 +22,7 @@ This profile hosts R packages and reproducible code associated with my research 
   - [Codes_DCCA_ARFIMA](https://github.com/tsprass/Codes_DCCA_ARFIMA) ![updated](https://img.shields.io/github/last-commit/tsprass/Codes_DCCA_ARFIMA?label=updated&style=flat-square) — Prass & Pumi (2026). *DFA and DCCA beyond short memory: asymptotics and bootstrap inference for bivariate trend-stationary processes*.
 
 ### BTSR — Bounded Time Series Regression
-- **R Package:** [BTSR](https://github.com/tsprass/BTSR) ![updated](https://img.shields.io/github/last-commit/tsprass/BTSR?label=updated&style=flat-square)
+- **R Package:** [BTSR](https://github.com/tsprass/BTSR) ([CRAN](https://CRAN.R-project.org/package=BTSR)) ![CRAN](https://img.shields.io/cran/v/BTSR?label=CRAN&style=flat-square) ![updated](https://img.shields.io/github/last-commit/tsprass/BTSR?label=updated&style=flat-square)
 - **Papers & Code:**
   - [Codes_MARMA_Environmetrics](https://github.com/tsprass/Codes_MARMA_Environmetrics) ![updated](https://img.shields.io/github/last-commit/tsprass/Codes_MARMA_Environmetrics?label=updated&style=flat-square) — Pumi, Matsuoka, Prass, & Palm (2026). *A Matsuoka-Based GARMA Model for Environmental and Energy Systems: Theory, Estimation, and Applications*. *Environmetrics*, 37(3), e70095. [doi:10.1002/env.70095](https://doi.org/10.1002/env.70095)
   - [Codes_UWARMA_TEST](https://github.com/tsprass/Codes_UWARMA_TEST) ![updated](https://img.shields.io/github/last-commit/tsprass/Codes_UWARMA_TEST?label=updated&style=flat-square) — Pumi, Prass, & Taufemback (2024). *Unit-Weibull autoregressive moving average models*. *TEST*, 33, 204–229. [doi:10.1007/s11749-023-00893-8](https://doi.org/10.1007/s11749-023-00893-8)
