@@ -33,7 +33,9 @@ This profile hosts R packages and reproducible code associated with my research 
   - [Codes_PTSR_CompStat](https://github.com/tsprass/Codes_PTSR_CompStat) ![updated](https://img.shields.io/github/last-commit/tsprass/Codes_PTSR_CompStat?label=updated&style=flat-square) — Prass, Pumi, Taufemback, & Carlos (2025). *Positive time series regression models: theoretical and computational aspects*. *Computational Statistics*, 40(3), 1185–1215. [doi:10.1007/s00180-024-01531-z](https://doi.org/10.1007/s00180-024-01531-z)
 
 ### PPMiss — Long-Range Dependence under Missing Data
-- **R Package:** [PPMiss](https://github.com/tsprass/PPMiss) ![updated](https://img.shields.io/github/last-commit/tsprass/PPMiss?label=updated&style=flat-square) — Copula-based estimator for long-range dependent processes under missing data
+- **R Package:** [PPMiss](https://github.com/tsprass/PPMiss) ([CRAN](https://CRAN.R-project.org/package=PPMiss)) ![CRAN](https://img.shields.io/cran/v/PPMiss?label=CRAN&style=flat-square) ![updated](https://img.shields.io/github/last-commit/tsprass/PPMiss?label=updated&style=flat-square) — Copula-based estimator for long-range dependent processes under missing data
+- **Papers & Code:**
+  - [Codes_CopulaDecay_StatPapers](https://github.com/tsprass/Codes_CopulaDecay_StatPapers) ![updated](https://img.shields.io/github/last-commit/tsprass/Codes_CopulaDecay_StatPapers?label=updated&style=flat-square) — Pumi, Prass, & Lopes (2024). *A novel copula-based approach for parametric estimation of univariate time series through its covariance decay*. *Statistical Papers*, 65(2), 1041–1063. [doi:10.1007/s00362-023-01418-z](https://doi.org/10.1007/s00362-023-01418-z)
 
 ---
 
