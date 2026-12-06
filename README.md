@@ -28,7 +28,7 @@ This profile hosts R packages and reproducible code associated with my research 
   - [Codes_UWARMA_TEST](https://github.com/tsprass/Codes_UWARMA_TEST) ![updated](https://img.shields.io/github/last-commit/tsprass/Codes_UWARMA_TEST?label=updated&style=flat-square) — Pumi, Prass, & Taufemback (2024). *Unit-Weibull autoregressive moving average models*. *TEST*, 33, 204–229. [doi:10.1007/s11749-023-00893-8](https://doi.org/10.1007/s11749-023-00893-8)
 
 ### PTSR — Positive Time Series Regression
-- **R Package:** [PTSR (CRAN)](https://CRAN.R-project.org/package=PTSR) ![CRAN](https://img.shields.io/cran/v/PTSR?label=CRAN&style=flat-square)
+- **R Package:** [PTSR](https://github.com/tsprass/PTSR) ([CRAN](https://CRAN.R-project.org/package=PTSR)) ![CRAN](https://img.shields.io/cran/v/PTSR?label=CRAN&style=flat-square) ![updated](https://img.shields.io/github/last-commit/tsprass/PTSR?label=updated&style=flat-square)
 - **Papers & Code:**
   - [Codes_PTSR_CompStat](https://github.com/tsprass/Codes_PTSR_CompStat) ![updated](https://img.shields.io/github/last-commit/tsprass/Codes_PTSR_CompStat?label=updated&style=flat-square) — Prass, Pumi, Taufemback, & Carlos (2025). *Positive time series regression models: theoretical and computational aspects*. *Computational Statistics*, 40(3), 1185–1215. [doi:10.1007/s00180-024-01531-z](https://doi.org/10.1007/s00180-024-01531-z)
 
