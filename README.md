@@ -16,9 +16,10 @@ This profile hosts R packages and reproducible code associated with my research 
   - [Codes_PRTree_package](https://github.com/tsprass/Codes_PRTree_package) ![updated](https://img.shields.io/github/last-commit/tsprass/Codes_PRTree_package?label=updated&style=flat-square) — Prass, Neimaier, & Pumi (2026). *PRTree: An R Package for Probabilistic Regression Trees with Built-in Missing Data Handling*. *arXiv:2510.03634*. [doi:10.48550/arXiv.2510.03634](https://doi.org/10.48550/arXiv.2510.03634)
 
 ### DCCA — Detrended Fluctuation & Cross-Correlation Analysis
-- **R Package:** [DCCA (CRAN)](https://CRAN.R-project.org/package=DCCA) ![CRAN](https://img.shields.io/cran/v/DCCA?label=CRAN&style=flat-square)
+- **R Package:** [DCCA](https://github.com/tsprass/DCCA) ([CRAN](https://CRAN.R-project.org/package=DCCA)) ![CRAN](https://img.shields.io/cran/v/DCCA?label=CRAN&style=flat-square) ![updated](https://img.shields.io/github/last-commit/tsprass/DCCA?label=updated&style=flat-square)
 - **Papers & Code:**
-  - [Codes_DCCA_ARFIMA](https://github.com/tsprass/Codes_DCCA_ARFIMA) ![updated](https://img.shields.io/github/last-commit/tsprass/Codes_DCCA_ARFIMA?label=updated&style=flat-square) — Prass & Pumi (2026). *DFA and DCCA beyond short memory: asymptotics and bootstrap inference for bivariate trend-stationary processes*.
+  - [Codes_DCCA_package](https://github.com/tsprass/Codes_DCCA_package) ![updated](https://img.shields.io/github/last-commit/tsprass/Codes_DCCA_package?label=updated&style=flat-square) — Prass & Pumi (2026). *DCCA: Detrended Fluctuation and Detrended Cross-Correlation Analysis in R*.
+  - [Codes_DCCA_ARFIMA](https://github.com/tsprass/Codes_DCCA_ARFIMA) ![updated](https://img.shields.io/github/last-commit/tsprass/Codes_DCCA_ARFIMA?label=updated&style=flat-square) — Prass & Pumi (2026). *DFA and DCCA beyond short memory: asymptotics for bivariate trend-stationary processes*.
   - [Codes_DCCA_JMVA](https://github.com/tsprass/Codes_DCCA_JMVA) ![updated](https://img.shields.io/github/last-commit/tsprass/Codes_DCCA_JMVA?label=updated&style=flat-square) — Prass & Pumi (2021). *On the behavior of the DFA and DCCA in trend-stationary processes*. *Journal of Multivariate Analysis*, 182, 104703. [doi:10.1016/j.jmva.2020.104703](https://doi.org/10.1016/j.jmva.2020.104703)
 
 ### BTSR — Bounded Time Series Regression
