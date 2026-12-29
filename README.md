@@ -9,7 +9,7 @@ This profile hosts R packages and reproducible code associated with my research 
 ## Research Themes & Reproducible Code
 
 ### PRTree — Probabilistic Regression Trees
-- **R Package:** [PRTree](https://github.com/tsprass/PRTree) ![updated](https://img.shields.io/github/last-commit/tsprass/PRTree?label=updated&style=flat-square)
+- **R Package:** [PRTree](https://github.com/tsprass/PRTree) ([CRAN](https://CRAN.R-project.org/package=PRTree)) ![CRAN](https://img.shields.io/cran/v/PRTree?label=CRAN&style=flat-square) ![updated](https://img.shields.io/github/last-commit/tsprass/PRTree?label=updated&style=flat-square)
 - **Papers & Code:**
   - [Codes_PRTree_AMMOD](https://github.com/tsprass/Codes_PRTree_AMMOD) ![updated](https://img.shields.io/github/last-commit/tsprass/Codes_PRTree_AMMOD?label=updated&style=flat-square) — Prass, Neimaier, & Pumi (2027). *Handling missing data in probabilistic regression trees*. *Applied Mathematical Modelling*, 165, 117450. [doi:10.1016/j.apm.2026.117450](https://doi.org/10.1016/j.apm.2026.117450)
   - [Codes_PRTree_Clustering](https://github.com/tsprass/Codes_PRTree_Clustering) ![updated](https://img.shields.io/github/last-commit/tsprass/Codes_PRTree_Clustering?label=updated&style=flat-square) — Alonso & Prass (2026). *Cross-Prediction Symmetry Distance: A Tree-Based Method for Time Series Clustering with Exogenous Variables*.
